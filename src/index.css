@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --font-title: "Montserrat", sans-serif;
+  --font-subtitle: "Outfit", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+:root {
+  font-family: var(--font-body);
+  scroll-behavior: smooth;
+}
+
+h1, h2 { font-family: var(--font-title); text-wrap: balance; }
+h3 { font-family: var(--font-subtitle); }
+
+/* Clases base sin 'group' para evitar el error de PostCSS */
+.btn-ui {
+  @apply flex items-center justify-center gap-2 px-6 py-4 rounded-xl font-bold 
+         transition-all duration-300 active:scale-95 shadow-md hover:shadow-xl w-full md:w-64;
+}
+
+.input-ui {
+  @apply w-full px-5 py-3 bg-white border-2 border-gray-100 rounded-xl outline-none 
+         focus:border-blue-600 focus:ring-4 focus:ring-blue-100 transition-all text-gray-800;
+}
